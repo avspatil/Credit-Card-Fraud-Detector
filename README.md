@@ -10,7 +10,6 @@ Predicts whether a credit card transaction is normal (`0`) or fraudulent (`1`). 
 | `credit_card_model.pkl` | Current model, most updated, made by the current notebook |
 | `fraud-detection.original.ipynb` | First version, used as reference |
 | `credit_card_model.original.pkl` | First model, used as reference |
-| `data/creditcard.csv` | The dataset (download separately, see Setup) |
 
 ## Setup
 
