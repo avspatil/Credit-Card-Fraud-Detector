@@ -1,0 +1,8 @@
+# Dataset (too large for GitHub)
+data/
+creditcard.csv.zip
+
+# Local environment
+.venv/
+.ipynb_checkpoints/
+__pycache__/
